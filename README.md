@@ -1,16 +1,75 @@
-# React + Vite
+# TechShare - 技術記事共有アプリ
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## 概要
+技術記事を投稿・閲覧・検索できるWebアプリです。
+エンジニアが学んだことをアウトプットし、シェアする場として設計しました。
 
-Currently, two official plugins are available:
+🔗 **デモ**：https://tech-share-app-ten.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 画面
+![alt text](トップ画面.png)
 
-## React Compiler
+## 技術スタック
+| 技術 | 選定理由 |
+|---|---|
+| React | コンポーネント設計でUIを整理するため |
+| Vite | 高速なビルド環境を整えるため |
+| Tailwind CSS | 素早くスタイリングし開発速度を上げるため |
+| json-server | バックエンド実装に集中せずAPI設計を学ぶため |
+| React Router | SPAでのページ遷移を自然に実装するため |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 工夫したポイント
+- Atomic Design でコンポーネントを設計し、再利用性を高めた
+- カスタムフック（useSearch）に検索ロジックを分離した
+- Context API でログイン状態をグローバルに管理した
 
-## Expanding the Oxlint configuration
+## 難しかったこと
+- ここまでのREADMEの内容は、ほぼ例をうつしましたが、ここからは今回やってみて実際に感じたことです。
+- ちょっとしたミスや、様々なエラーの対応でかなり時間がかかりました。
+- 今回はほぼ解説通りに作成するので精一杯でした。
+- 求人応募時に使えるくらい、新しいものや、ポートフォリオを作成できるようになりたいです。
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## セットアップ
+
+### 1. リポジトリをクローンする
+```bash
+git clone [https://github.com/tana-hi/tech-share-app.git](https://github.com/tana-hi/tech-share-app.git)
+cd tech-share-app
+
+```
+
+### 2. パッケージをインストールする
+
+```bash
+npm install
+
+```
+
+### 3. 環境変数を設定する
+
+プロジェクト直下に `.env` ファイルを作成し、以下を記述します。
+
+```env
+VITE_API_URL=http://localhost:3000
+
+```
+
+### 4. APIサーバー（json-server）を起動する
+
+```bash
+npx json-server --watch db.json --port 3000
+
+```
+
+### 5. フロントエンドを起動する
+
+別のターミナルを開き、以下を実行します。
+
+```bash
+npm run dev
+
+```
+
+起動後、ブラウザで `http://localhost:5173` にアクセスします。
+
+```
