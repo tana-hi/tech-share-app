@@ -20,20 +20,6 @@
       "author": "Tech Taro",
       "createdAt": "2026-12-19",
       "id": "Brrf6v13mBo"
-    },
-    {
-      "title": "あいうえお",
-      "content": "## かきくけこ\n\nさしすせそ\n",
-      "author": "Tech Taro",
-      "createdAt": "2026-12-19",
-      "id": "aT8AMRmKv0Y"
-    },
-    {
-      "title": "ABCDE",
-      "content": "## FGHIJ\nKLMNOP",
-      "author": "Tech Taro",
-      "createdAt": "2026-12-19",
-      "id": "G6_w0NF0w9g"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
