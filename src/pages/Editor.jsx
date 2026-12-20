@@ -85,7 +85,7 @@ useEffect(() => {
           onChange={(e) => setContent(e.target.value)}
         />
 
-        <div className="flex-1 p-4 border rounded-lg bg-white overflow-y-auto prose max-w-none [&_h1]:text-gray-900 [&_h2]:text-gray-900 [&_h3]:text-gray-900">
+        <div className="flex-1 p-4 border rounded-lg bg-white overflow-y-auto prose max-w-none [&_h1]:text-gray-900 [&_h2]:text-gray-900 [&_h3]:text-gray-900 [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:list-decimal [&_ol]:pl-6 [&_li]:my-1">
           {content ? (
             <ReactMarkdown>{content}</ReactMarkdown>
           ) : (
