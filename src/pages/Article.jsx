@@ -39,7 +39,7 @@ export default function Article() {
       </div>
 
       {/* react-markdownを使って描画 */}
-      <div className="prose max-w-none text-gray-800 leading-relaxed whitespace-pre-wrap [&_h1]:text-gray-900 [&_h2]:text-gray-900 [&_h3]:text-gray-900 [&_h2]:font-bold">
+      <div className="prose max-w-none text-gray-800 leading-relaxed whitespace-pre-wrap [&_h1]:text-gray-900 [&_h2]:text-gray-900 [&_h3]:text-gray-900 [&_h2]:font-bold [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:text-left [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:text-left [&_li]:my-1 [&_li]:text-left">
         <ReactMarkdown>{article.content}</ReactMarkdown>
       </div>
     </div>
